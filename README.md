@@ -13,3 +13,6 @@ Sistema de lacunas progressivas
 Controle de reprodução inteligente
 Salvamento de progresso do usuário
 Interface responsiva e intuitiva
+<br> <br>
+----------------------------------------------------------
+<img src="https://i.imgur.com/UUaLC7V.png" width="500" height="800"/>
