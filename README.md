@@ -1,18 +1,16 @@
-# Tool-for-learning-English
-Ferramenta para o auxilio daqueles que buscam aprender um novo idioma.
-Aplicativo de aprendizado de idiomas através de música. O usuário escuta a música e completa as lacunas da letra escolhendo as palavras corretas. Se acertar, a música continua; se errar, volta uma lacuna e repete até completar toda a canção.
-Arquitetura técnica:
-Front-end: React ou Vue.js para interface interativa
-Back-end: Node.js ou Python (Flask/Django) para gerenciar letras e usuários
-Banco de dados: MongoDB ou PostgreSQL para armazenar progresso dos usuários
-Audio: Biblioteca como Howler.js para controle preciso da reprodução
-Funcionalidades principais:
+# learn_music_app
 
-Sincronização entre áudio e texto
-Sistema de lacunas progressivas
-Controle de reprodução inteligente
-Salvamento de progresso do usuário
-Interface responsiva e intuitiva
-<br> <br>
-----------------------------------------------------------
-<img src="https://i.imgur.com/UUaLC7V.png" width="500" height="800"/>
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
